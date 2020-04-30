@@ -1,1 +1,5 @@
-Welcome to the Cuanren-team wiki!
+1. [Descripción del proyecto](https://github.com/Cuaren-team/Cuanren-team/wiki/Descripci%C3%B3n-del-proyecto)
+2. [Casos de Uso](https://github.com/Cuaren-team/Cuanren-team/wiki/Casos-de-Uso)
+3. [Mockups](https://github.com/Cuaren-team/Cuanren-team/wiki/Mockups)
+4. [Arquitectura de Software](https://github.com/Cuaren-team/Cuanren-team/wiki/Arquitectura-de-software)
+5. [Scrum](https://github.com/Cuaren-team/Cuanren-team/wiki/Scrum)
