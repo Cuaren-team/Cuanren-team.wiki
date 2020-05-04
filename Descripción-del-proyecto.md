@@ -9,5 +9,5 @@ Objetivos específicos:
 # Requerimientos Generales
 
 # Usuarios
-- Administrador
-- Usuarios
+- Administrador: Docente que lidera la actividad que tiene motivo de viaje.
+- Usuarios: padres de familia o tutor a cargo del menor.
