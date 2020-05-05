@@ -4,7 +4,7 @@
 | Definir el proyecto | Content Cell  |  |
 | Identificar usuarios | Content Cell  |  |
 | Desarrollar casos de uso | Content Cell  |  |
-| Probar las historias de usuario| Content Cell  |  |
+| Elegir la herramienta a usar para el diseño de mockups | Content Cell  |  |
 | Probar las historias de usuario| Content Cell  |  |
 | Probar las historias de usuario| Content Cell  |  |
 | Probar las historias de usuario| Content Cell  |  |
