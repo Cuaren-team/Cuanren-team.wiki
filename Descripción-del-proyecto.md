@@ -14,12 +14,21 @@ Objetivos específicos:
 # Requerimientos Generales
 El proponente debe describir los aspectos técnicos que permiten cumplir con la provisión solicitada, de acuerdo al siguiente detalle:
 A continuación, detallamos el alcance del sistema, los requisitos mínimos a ser implementados en cada módulo de los cuales estará constituido el Sistema de Software, mismos que deberán ser modificados a requerimiento de la Entidad.
+
 MODULO I: ADMINISTRACIÓN DE ACCESO Y USUARIO
 - Administración de usuarios del Sistema
 - Gestión de usuarios
 - Gestionar Backup y réplicas de base de datos
 
+MODULO II: USUARIO PROFESOR
+- Programación y planificación de actividades
+- Notificación a los padres de familia de las actividades
+- Verificación del consentimiento de los padres de familia
 
+MODULO III: USUARIO PADRE DE FAMILIA
+- Creación de usuario
+- Aprobación o rechazo de solicitudes de viaje o visita
+- Notificación de nuevas actividades
 # Usuarios
 - Usuario Administrador: Es el encargado de gestionar las bases de datos, el back-up y las replicas de las bases de datos.
 - Usuario Docente: Es el que se encarga de programar las actividades que tiene motivo de viaje.
