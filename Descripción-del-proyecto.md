@@ -4,9 +4,12 @@ Es por eso que El Gobierno Autónomo Municipal de Santa Cruz de la Sierra ha lan
 
 # Objetivo del proyecto
 Objetivo general: 
-Realizar un software que permita a los padres dar permiso a sus hijos para realizar viajes.
+Realizar un software que les permita a las autoridades de las diferentes unidades educativas y colegios asegurarse que sus alumnos tengan el consentimiento de sus padres o tutor para realizar actividades con motivo de viaje.
 
 Objetivos específicos:
+- 
+-
+-
 
 # Requerimientos Generales
 
