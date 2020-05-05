@@ -3,6 +3,7 @@ Actualmente es muy importante para un gobierno velar siempre por el bienestar y 
 Es por eso que El Gobierno Autónomo Municipal de Santa Cruz de la Sierra ha lanzado la convocatoria para la realización de un software que asegure el consentimiento de los padres en las actividades de viaje de los distintos colegios y escuelas.
 
 # Objetivo del proyecto
+
 Objetivo general: 
 Realizar un software que les permita a las autoridades de las diferentes unidades educativas y colegios asegurarse que sus alumnos tengan el consentimiento de sus padres o tutor para realizar actividades con motivo de viaje.
 
