@@ -12,6 +12,12 @@ Objetivos específicos:
 -
 
 # Requerimientos Generales
+El proponente debe describir los aspectos técnicos que permiten cumplir con la provisión solicitada, de acuerdo al siguiente detalle:
+A continuación, detallamos el alcance del sistema, los requisitos mínimos a ser implementados en cada módulo de los cuales estará constituido el Sistema de Software, mismos que deberán ser modificados a requerimiento de la Entidad.
+MODULO I: ADMINISTRACIÓN DE ACCESO Y USUARIO
+• Administración de usuarios del Sistema 
+• Gestión de usuarios
+• Gestionar Backup y réplicas de base de datos
 
 
 # Usuarios
