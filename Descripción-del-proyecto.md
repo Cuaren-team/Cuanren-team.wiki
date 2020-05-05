@@ -16,5 +16,5 @@ Objetivos específicos:
 
 # Usuarios
 - Usuario Administrador: Es el encargado de gestionar las bases de datos, el back-up y las replicas de las bases de datos.
-- Usuario Docente: El es que se encarga de programar las actividades que tiene motivo de viaje.
+- Usuario Docente: Es el que se encarga de programar las actividades que tiene motivo de viaje.
 - Usuario Padre de Familia o Tutor: Uno de los padres de familia o tutor a cargo del menor.
