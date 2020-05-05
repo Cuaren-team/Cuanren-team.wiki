@@ -3,11 +3,10 @@ Actualmente es muy importante para un gobierno velar siempre por el bienestar y 
 Es por eso que El Gobierno Autónomo Municipal de Santa Cruz de la Sierra ha lanzado la convocatoria para la realización de un software que asegure el consentimiento de los padres en las actividades de viaje de los distintos colegios y escuelas.
 
 # Objetivo del proyecto
-
-Objetivo general: 
+### Objetivo general: 
 Realizar un software que les permita a las autoridades de las diferentes unidades educativas y colegios asegurarse que sus alumnos tengan el consentimiento de sus padres o tutor para realizar actividades con motivo de viaje.
 
-Objetivos específicos:
+### Objetivos específicos:
 - 
 -
 -
@@ -16,17 +15,17 @@ Objetivos específicos:
 El proponente debe describir los aspectos técnicos que permiten cumplir con la provisión solicitada, de acuerdo al siguiente detalle:
 A continuación, detallamos el alcance del sistema, los requisitos mínimos a ser implementados en cada módulo de los cuales estará constituido el Sistema de Software, mismos que deberán ser modificados a requerimiento de la Entidad.
 
-MODULO I: ADMINISTRACIÓN DE ACCESO Y USUARIO
+### MODULO I: ADMINISTRACIÓN DE ACCESO Y USUARIO
 - Administración de usuarios del Sistema
 - Gestión de usuarios
 - Gestionar Backup y réplicas de base de datos
 
-MODULO II: USUARIO PROFESOR
+### MODULO II: USUARIO PROFESOR
 - Programación y planificación de actividades
 - Notificación a los padres de familia de las actividades
 - Verificación del consentimiento de los padres de familia
 
-MODULO III: USUARIO PADRE DE FAMILIA
+### MODULO III: USUARIO PADRE DE FAMILIA
 - Creación de usuario
 - Aprobación o rechazo de solicitudes de viaje o visita
 - Notificación de nuevas actividades
