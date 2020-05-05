@@ -13,4 +13,4 @@ Objetivos específicos:
 
 # Usuarios
 - Usuario Administrador: Docente que lidera la actividad que tiene motivo de viaje.
-- Usuario Padre de Familia o Tutor: padres de familia o tutor a cargo del menor.
+- Usuario Padre de Familia o Tutor: Uno de los padres de familia o tutor a cargo del menor.
