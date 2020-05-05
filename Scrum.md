@@ -3,6 +3,12 @@
 | ------------- | ------------- |  ------------- |
 | Desarrollar casos de uso | Content Cell  |  |
 | Probar las historias de usuario| Content Cell  |  |
+| Probar las historias de usuario| Content Cell  |  |
+| Probar las historias de usuario| Content Cell  |  |
+| Probar las historias de usuario| Content Cell  |  |
+| Probar las historias de usuario| Content Cell  |  |
+| Probar las historias de usuario| Content Cell  |  |
+| Probar las historias de usuario| Content Cell  |  |
 # Sprint 2
 ## Tareas completadas
 ## Tareas arrastradas
