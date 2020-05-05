@@ -1,9 +1,9 @@
 # Sprint 1
 | Título   | Estimación  | Estado |
 | ------------- | ------------- |  ------------- |
+| Definir el proyecto | Content Cell  |  |
+| Identificar usuarios | Content Cell  |  |
 | Desarrollar casos de uso | Content Cell  |  |
-| Probar las historias de usuario| Content Cell  |  |
-| Probar las historias de usuario| Content Cell  |  |
 | Probar las historias de usuario| Content Cell  |  |
 | Probar las historias de usuario| Content Cell  |  |
 | Probar las historias de usuario| Content Cell  |  |
