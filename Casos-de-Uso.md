@@ -32,6 +32,3 @@ El primero será el que ingrese a la página y pueda ver y modificar todo el con
 ## Visualización de lista de alumnos
 
 ![Visualización de lista de alumnos](https://user-images.githubusercontent.com/25603357/81274591-7e439b80-901e-11ea-8e8a-14ab1cee9194.jpeg)
-
-# Caso de Uso (Usuario Administrador)
-
