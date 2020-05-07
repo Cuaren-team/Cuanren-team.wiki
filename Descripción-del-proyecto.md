@@ -7,9 +7,9 @@ Es por eso que El Gobierno Autónomo Municipal de Santa Cruz de la Sierra ha lan
 Realizar un software que les permita a las autoridades de las diferentes unidades educativas y colegios asegurarse que sus alumnos tengan el consentimiento de sus padres o tutor para realizar actividades con motivo de viaje.
 
 ### Objetivos específicos:
-- Diseño y desarrollo del programa en cuestión.
-- Estructuración 
--
+- Diseño y desarrollo del Front End del programa en cuestión.
+- Diseño y desarrollo del Back End del programa en cuestión.
+- Realizar el diseño de la estructuración lógica del programa que luego será implementada.
 
 # Requerimientos Generales
 El proponente debe describir los aspectos técnicos que permiten cumplir con la provisión solicitada, de acuerdo al siguiente detalle:
