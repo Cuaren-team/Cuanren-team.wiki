@@ -9,6 +9,8 @@
 | 6 | Diseñar la arquitectura del proyecto | 13  | In Progress |
 | 7 | Definir el tipo de colaboración | 13 | In Progress |
 | 8 | Crear el resumen del sprint en la wiki | 5 | In Progress |
+| 9 | Probar las historias de usuario | 13 | In Progress |
+| 10 | Revisar que se cumpla con los requisitos del proyecto | 8 | In Progress |
 
 # Sprint 2
 | Nº | Tareas del Proyecto - Sprint 2 | Estimación | Estado |
