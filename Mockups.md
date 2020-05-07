@@ -1,5 +1,7 @@
 # Introducción
-Los mockups son un modelo de baja calidad del proyecto "Parental Control". Los siguientes mockups nos permitirán conocer el diseño de las diferentes pantallas de la aplicación. En la que nos mostrará las diferentes maneras que los usuarios tienen de proceder para la aprobación, rechazo o información de los viajes o visitas escolares. Los mockups fueron diseñados por la herramienta balsamic.cloud, y la estructuración de la secuencia de pantallas fue realizada por Pop app.
+Los mockups son un modelo de baja calidad del proyecto "Parental Control". Los siguientes mockups nos permitirán conocer el diseño de las diferentes pantallas de la aplicación. 
+
+En la que nos mostrará las diferentes maneras que los usuarios tienen de proceder para la aprobación, rechazo o información de los viajes o visitas escolares. Los mockups fueron diseñados por la herramienta balsamic.cloud, y la estructuración de la secuencia de pantallas fue realizada por Pop app.
 
 Secuencia de pantallas: https://marvelapp.com/580beed
 
