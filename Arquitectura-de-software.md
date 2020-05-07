@@ -12,7 +12,9 @@ En esta parte, se plantea la arquitectura del software que se trata del diseño 
 
 ## Tecnologías
 
-
+- HTML
+- CSS
+- JavaScript 
 
 # Arquitectura de back-end
 ## Diagramas
@@ -20,5 +22,8 @@ En esta parte, se plantea la arquitectura del software que se trata del diseño 
 ![Back End](https://user-images.githubusercontent.com/25603357/81282515-43933080-9029-11ea-8dbc-865e66c622d7.jpeg)
 
 ## Tecnologías
+
+- PHP
+- MySqul 
 
 
