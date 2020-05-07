@@ -1,5 +1,6 @@
 # Introducción
 Actualmente es muy importante para un gobierno velar siempre por el bienestar y seguridad de todos los ciudadanos, pero por sobretodo de sus menores de edad, debido en parte a factores que se presentan a muy temprana edad en nuestra sociedad como ser la drogadicción, el alcoholismo, entre otros.
+
 Es por eso que El Gobierno Autónomo Municipal de Santa Cruz de la Sierra ha lanzado la convocatoria para la realización de un software que asegure el consentimiento de los padres en las actividades de viaje de los distintos colegios y escuelas.
 
 # Objetivo del proyecto
