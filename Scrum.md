@@ -1,5 +1,5 @@
 # Sprint 1
-| Título   | Estimación  | Estado |
+| Taareas del Proyecto | Estimación  | Estado |
 | ------------- | ------------- |  ------------- |
 | Definir el proyecto | 2 | Done |
 | Identificar usuarios | 5 | Done |
@@ -18,16 +18,13 @@
 | Diseñar la arquitectura del proyecto | 13  | Done |
 | Definir el tipo de colaboración | 13 | Done |
 | Crear el resumen del sprint en la wiki | 5 | Done |
-
-| Título   | Estimación  | Estado |
-| ------------- | ------------- |  ------------- |
-| Realizar un diagrama orientado a objetos | 8 | In progress |
-| Realizar un diagrama de base de datos | 21 | In Progress |
-| Realizar diagramas de Secuencia | 13 | In Progress |
-| Implemaentar Casos de Uso | 5 | In Progress |
-| Otorgar permisos | 21 | In Progress |
-| Desarrollo del back end | 21 | In Progress |
-| Revisar los comentarios | 5 | In Progress |
+| Realizar un diagrama orientado a objetos | 8 | To Do |
+| Realizar un diagrama de base de datos | 21 | To Do |
+| Realizar diagramas de Secuencia | 13 | To Do |
+| Implemaentar Casos de Uso | 5 | To Do |
+| Otorgar permisos | 21 | To Do |
+| Desarrollo del back end | 21 | To Do |
+| Revisar los comentarios | 5 | To Do |
 
 # Sprint 3
 ## Tareas completadas
