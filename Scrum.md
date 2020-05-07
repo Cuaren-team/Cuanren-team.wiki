@@ -1,5 +1,5 @@
 # Sprint 1
-| Taareas del Proyecto | Estimación  | Estado |
+| Tareas del Proyecto - Sprint 1 | Estimación| Estado |
 | ------------- | ------------- |  ------------- |
 | Definir el proyecto | 2 | Done |
 | Identificar usuarios | 5 | Done |
@@ -11,7 +11,7 @@
 | Crear el resumen del sprint en la wiki | 5 | In Progress |
 
 # Sprint 2
-| Título   | Estimación  | Estado |
+| Tareas del Proyecto - Sprint 2 | Estimación | Estado |
 | ------------- | ------------- |  ------------- |
 | Desarrollar casos de uso | 8 | Done |
 | Diseñar los mockups | 21  | Done |
