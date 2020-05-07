@@ -27,6 +27,10 @@ Los mockups son un modelo de baja calidad del proyecto "Parental Control". Los s
 
 ![Viajes disponibles (Confirmado)](https://user-images.githubusercontent.com/25603357/81271630-56eacf80-901a-11ea-8c60-5a38be2c1777.jpg)
 
+## FAQ's
+
+![FAQ's usuario creado](https://user-images.githubusercontent.com/25603357/81271611-54887580-901a-11ea-8d8b-e1039565b393.jpg)
+
 # Mockups (Caso de uso 2)
 
 ## Inicio de sesión
@@ -44,6 +48,10 @@ Los mockups son un modelo de baja calidad del proyecto "Parental Control". Los s
 ## Visualización de la lista de alumnos
 
 ![Lista de alumnos](https://user-images.githubusercontent.com/25603357/81271624-56523900-901a-11ea-8be3-3512465e0bc5.jpg)
+
+## FAQ's
+
+![FAQ's usuario creado](https://user-images.githubusercontent.com/25603357/81271611-54887580-901a-11ea-8d8b-e1039565b393.jpg)
 
 # Mockups (Caso de uso 3)
 
