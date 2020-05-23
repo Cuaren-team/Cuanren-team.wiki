@@ -29,5 +29,15 @@
 | 12 | Revisar los comentarios | 5 | To Do |
 
 # Sprint 3
+| Nº | Tareas del Proyecto - Sprint 1 | Estimación| Estado |
+| ------------- | ------------- | ------------- |  ------------- |
+| 1 | Definir el proyecto | 2 | Done |
+
+# Sprint 4
+| Nº | Tareas del Proyecto - Sprint 1 | Estimación| Estado |
+| ------------- | ------------- | ------------- |  ------------- |
+| 1 | Definir el proyecto | 2 | Done |
+
+
 ## Tareas completadas
 ## Tareas arrastradas
