@@ -61,6 +61,3 @@
 | 10 | Otorgar permisos | 21 | In Progress |
 | 11 | Desarrollo del back end | 21 | In Progress |
 | 12 | Revisar los comentarios | 5 | In Progress |
-
-## Tareas completadas
-## Tareas arrastradas
