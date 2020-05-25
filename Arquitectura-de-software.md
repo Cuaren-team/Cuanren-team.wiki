@@ -26,6 +26,17 @@ Se la denomina también arquitectura lógica, pues consiste en un conjunto de pa
 ## Tecnologías
 
 - PHP
-- MySqul 
+- MySql 
 
+# Diagrama de base de Datos
+## Elementos de la BD
 
+![Elementos de la base de datos](https://user-images.githubusercontent.com/25603357/82776395-cb927c00-9e18-11ea-8ab0-77338bc15fdc.PNG)
+
+## Entidades y relaciones de la BD
+
+![Entidades y relaciones de la DB](https://user-images.githubusercontent.com/25603357/82776396-cc2b1280-9e18-11ea-8dbd-190a93be02a0.PNG)
+
+## Diagrama de la BD
+
+![Diagrama de la DB](https://user-images.githubusercontent.com/25603357/82776397-ccc3a900-9e18-11ea-9099-55eddc986161.PNG) 
