@@ -49,15 +49,15 @@
 # Sprint 4
 | Nº | Tareas del Proyecto - Sprint 1 | Estimación| Estado |
 | ------------- | ------------- | ------------- |  ------------- |
-| 1 | Realizar un Diagrama de Base de Datos | 21 | In Progress |
-| 2 | Realizar un Diagrama de Secuencia | 13 | In Progress |
-| 3 | Realizar un Diagrama Orientado a Objetos | 8 | In Progress |
-| 4 | Desarrollo de la pantalla de Inicio | 8 | In Progress |
+| 1 | Realizar un Diagrama de Base de Datos | 21 | Done |
+| 2 | Realizar un Diagrama de Secuencia | 13 | Done |
+| 3 | Realizar un Diagrama Orientado a Objetos | 8 | Done |
+| 4 | Desarrollo de la pantalla de Inicio | 8 | Done |
 | 5 | Desarrollo de la pantalla de Edición de Permiso| 8 | In Progress |
-| 6 | Desarrollo de pantalla de Crear Visita | 8 | In Progress |
-| 7 | Desarrollo de pantalla de Visitas | 8 | In Progress |
+| 6 | Desarrollo de pantalla de Crear Visita | 8 | Done |
+| 7 | Desarrollo de pantalla de Visitas | 8 | Done |
 | 8 | Desarrollo de pantalla de Confirmación Permiso | 8 | In Progress | 
-| 9 | Implementar Casos de Uso | 5 | In Progress |
+| 9 | Implementar Casos de Uso | 5 | Done |
 | 10 | Otorgar permisos | 21 | In Progress |
 | 11 | Desarrollo del back end | 21 | In Progress |
-| 12 | Revisar los comentarios | 5 | In Progress |
+| 12 | Revisar los comentarios | 5 | Done |
